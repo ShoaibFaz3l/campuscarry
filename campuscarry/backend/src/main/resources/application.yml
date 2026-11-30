@@ -6,7 +6,7 @@ spring:
     active: ${SPRING_PROFILES_ACTIVE:local}
 
   datasource:
-    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://${DB_HOST:dpg-dc6qf6mq1p3s73e0h2kg-a}:${DB_PORT:5432}/${DB_NAME:campuscarry_r604}}
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://${DB_HOST:dpg-dc6qf6mq1p3s73e0h2kg-a.singapore-postgres.render.com}:${DB_PORT:5432}/${DB_NAME:campuscarry_r604}?sslmode=require}
     username: ${DB_USER:campuscarry_r604_user}
     password: ${DB_PASSWORD:rsKlmJOUzenY6JWjSuH5aorflbTBl3kT}
     driver-class-name: org.postgresql.Driver
