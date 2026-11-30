@@ -6,9 +6,9 @@ spring:
     active: ${SPRING_PROFILES_ACTIVE:local}
 
   datasource:
-    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:campuscarry}
-    username: ${DB_USER:campuscarry_app}
-    password: ${DB_PASSWORD:campuscarry_dev_pw}
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://${DB_HOST:dpg-dc6qf6mq1p3s73e0h2kg-a}:${DB_PORT:5432}/${DB_NAME:campuscarry_r604}}
+    username: ${DB_USER:campuscarry_r604_user}
+    password: ${DB_PASSWORD:rsKlmJOUzenY6JWjSuH5aorflbTBl3kT}
     driver-class-name: org.postgresql.Driver
     hikari:
       pool-name: campuscarry-hikari
@@ -90,7 +90,7 @@ app:
   seed:
     enabled: ${SEED_ENABLED:true}
   cors:
-    allowed-origins: ${APP_CORS_ORIGINS:http://localhost:5173}
+    allowed-origins: ${APP_CORS_ORIGINS:https://campuscarry-sggs.netlify.app,http://localhost:5173,*}
   jwt:
     secret: ${JWT_SECRET:change-me-to-a-long-random-base64-secret-in-prod-please-0123456789}
     access-token-ttl-minutes: ${JWT_ACCESS_TTL_MINUTES:30}
