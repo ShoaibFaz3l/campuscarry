@@ -1,0 +1,12 @@
+# Ignore build artifacts and large dependencies
+**/node_modules/
+**/target/
+**/dist/
+**/.idea/
+**/*.class
+**/*.log
+mingit/
+MinGit.zip
+.vscode/
+.DS_Store
+*.tmp

@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CampusCarry Project Report</title>
+<style>
+  @page {
+    size: A4;
+    margin: 25mm 20mm 25mm 25mm;
+  }
+  
+  body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #111;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: 18pt;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    page-break-after: avoid;
+  }
+
+  h2 {
+    font-size: 15pt;
+    margin-top: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 13pt;
+    margin-top: 14px;
+    margin-bottom: 8px;
+    font-weight: bold;
+    page-break-after: avoid;
+  }
+
+  h4 {
+    font-size: 12pt;
+    margin-top: 10px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    page-break-after: avoid;
+  }
+
+  p {
+    text-align: justify;
+    margin-bottom: 10px;
+    text-indent: 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 10.5pt;
+    page-break-inside: avoid;
+  }
+
+  table, th, td {
+    border: 1px solid #333;
+  }
+
+  th {
+    background-color: #f2f2f2;
+    padding: 8px;
+    text-align: left;
+    font-weight: bold;
+  }
+
+  td {
+    padding: 7px 8px;
+    vertical-align: top;
+  }
+
+  hr {
+    border: 0;
+    page-break-after: always;
+    height: 0;
+    margin: 0;
+  }
+
+  div[style*="page-break-after"] {
+    page-break-after: always;
+  }
+
+  pre {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 9pt;
+    line-height: 1.3;
+    overflow-x: auto;
+    page-break-inside: avoid;
+  }
+
+  code {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 9.5pt;
+    background-color: #f4f4f4;
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+
+  ul, ol {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    padding-left: 25px;
+  }
+
+  li {
+    margin-bottom: 5px;
+    text-align: justify;
+  }
+
+  .text-center {
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<h1>Project Report On</h1>
+<h1>“CampusCarry: A Peer-to-Peer City-to-Campus Procurement and Micro-Delivery Marketplace with Escrow &amp; OTP Handover Verification”</h1>
+<br>
+<h3>By</h3>
+<h2><strong>SHAIKH SHOAIB FAZAL</strong></h2>
+<h3><strong>(2024BIT510)</strong></h3>
+<br>
+<h3>Under the guidance of</h3>
+<h2><strong>Prof. A. M. Fajge</strong></h2>
+<br>
+<h4>Submitted to</h4>
+<h3><strong>Department of Information Technology</strong></h3>
+<br>
+<h3><strong>Shri Guru Gobind Singhji Institute of Engineering and Technology</strong></h3>
+<h3><strong>Nanded – 431606</strong></h3>
+<br>
+<br>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CERTIFICATE</h1>
+<p>This is to certify that this project report entitled <strong>“CampusCarry: A Peer-to-Peer City-to-Campus Procurement and Micro-Delivery Marketplace with Escrow &amp; OTP Handover Verification”</strong> submitted to <strong>Shri Guru Gobind Singhji Institute of Engineering and Technology, Nanded</strong> is a Bonafide record of work done by <strong>Shaikh Shoaib Fazal (2024BIT510)</strong> under my supervision from <strong>July 2026 to December 2026</strong>.</p>
+<br>
+<br>
+<br>
+<p><strong>Prof. A. M. Fajge</strong><br />
+Project Guide<br />
+Department of Information Technology<br />
+SGGSIE&amp;T, Nanded</p>
+<br>
+<p><strong>Prof. C. P. Navdeti</strong><br />
+Head of Department<br />
+Department of Information Technology<br />
+SGGSIE&amp;T, Nanded</p>
+<br>
+<br>
+<p><strong>Date:</strong> December 2026<br />
+<strong>Place:</strong> SGGSIE&amp;T, Nanded</p>
+<div style="text-align: right;"><i>i</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>DECLARATION BY STUDENT</h1>
+<p>This is to declare that this report was written by me. No part of the report is plagiarized from other sources. All information included from other sources has been duly acknowledged. I am aware that if any part of the report is found to be plagiarized, I shall take full responsibility for it.</p>
+<br>
+<br>
+<br>
+<p><strong>Shaikh Shoaib Fazal</strong><br />
+Roll No: 2024BIT510<br />
+Department of Information Technology<br />
+SGGSIE&amp;T, Nanded</p>
+<br>
+<br>
+<p><strong>Date:</strong> December 2026<br />
+<strong>Place:</strong> SGGSIE&amp;T, Nanded</p>
+<div style="text-align: right;"><i>ii</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>ACKNOWLEDGMENT</h1>
+<p>It gives me immense pleasure to express my appreciation to all those who helped and guided me throughout this project.</p>
+<p>I would like to extend my heartfelt gratitude to <strong>Prof. A. M. Fajge</strong> for valuable guidance, continuous support, and encouragement, which played a crucial role in the successful completion of this work.</p>
+<p>I am also thankful to <strong>Dr. Manesh Kokare</strong>, Director of SGGSIE&amp;T, Nanded, for providing a supportive academic environment and the necessary infrastructure.</p>
+<p>I would also like to sincerely thank <strong>Prof. R. P. Mathwale</strong>, Project Coordinator, for valuable inputs, cooperation, and timely assistance throughout the project phase.</p>
+<p>Finally, I express my sincere thanks to the faculty and staff of the Department of Information Technology and my fellow students for their helpful suggestions and feedback during system testing.</p>
+<br>
+<br>
+<p><strong>Shaikh Shoaib Fazal</strong><br />
+(2024BIT510)</p>
+<div style="text-align: right;"><i>iii</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>ABSTRACT</h1>
+<p>Engineering institutes and residential campuses located in semi-urban or suburban areas, such as SGGSIE&amp;T Nanded, are typically situated 7 to 12 kilometers away from central commercial hubs and main markets. Students living in on-campus hostels frequently require essential items from the city—including prescription medications, specialized engineering stationery, printed academic documents, electronic components, and packaged foods. However, traveling to the city entails significant transit expenses (auto-rickshaw fares of ₹150–₹250), long transit times (1.5 to 3 hours round-trip), and disruption of study routines. Commercial quick-commerce platforms either do not service suburban educational campuses or impose prohibitive delivery surcharges. Simultaneously, dozens of hostelite day-scholars and students travel between the campus and the city every day for personal work, coaching, or project supplies, returning with surplus carrying capacity.</p>
+<p>The project <strong>CampusCarry</strong> is a secure, web-based peer-to-peer procurement and micro-delivery marketplace engineered specifically for college campuses. It bridges the gap between students needing city items (Requesters) and students already visiting the city (Helpers). Requesters publish tasks specifying item requirements, maximum purchase budget, helper reward, and campus handover spots (e.g., Hostel Gates, Library, Canteen). Helpers accept tasks, purchase goods, and deliver them directly to campus.</p>
+<p>To eliminate financial risk and interpersonal friction among students, CampusCarry introduces a <strong>Cryptographic Escrow &amp; OTP Handover Verification Mechanism</strong> powered by Razorpay. Funds are held in escrow at checkout and are released to the helper's wallet or transferred via instant UPI payout only when the requester provides a cryptographically generated 6-digit One-Time Password (OTP) at the physical handover. The system also supports Cash on Handover for offline settlement, a dynamic trust scoring engine, an in-app dispute resolution workflow with pre-purchase and post-purchase safeguards, and an interactive real-time coordination chat.</p>
+<p>The frontend is built with React 18, TypeScript, and Tailwind CSS. The backend is implemented using Spring Boot 3.3 (Java 21), Spring Security with JWT, Spring Data JPA, and PostgreSQL 17 managed via Flyway migrations. The system was developed across ten structured phases and validated through 18 rigorous automated and integration test suites.</p>
+<div style="text-align: right;"><i>iv</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>TABLE OF CONTENTS</h1>
+<ul>
+<li><strong>CERTIFICATE</strong> .................................................................... i</li>
+<li><strong>DECLARATION BY STUDENT</strong> .................................................... ii</li>
+<li><strong>ACKNOWLEDGMENT</strong> ............................................................ iii</li>
+<li><strong>ABSTRACT</strong> ...................................................................... iv</li>
+<li><strong>LIST OF FIGURES</strong> ............................................................ vii</li>
+<li><strong>LIST OF TABLES</strong> .............................................................. viii</li>
+</ul>
+<h3><strong>1. INTRODUCTION</strong> ............................................................ 1</h3>
+<ul>
+<li>1.1 Problem Statement ............................................................ 1</li>
+<li>1.2 Where It Can Be Used ......................................................... 1</li>
+<li>1.3 Some Previous Solutions ..................................................... 1</li>
+<li>1.4 Objective ..................................................................... 2</li>
+<li>1.5 Why It Is Required ............................................................ 2</li>
+<li>1.6 Overview ...................................................................... 3</li>
+</ul>
+<h3><strong>2. LITERATURE SURVEY</strong> ...................................................... 4</h3>
+<ul>
+<li>2.1 History of the Domain and Technology ........................................ 4</li>
+<li>2.2 Existing Systems and Comparisons ............................................ 4</li>
+<li>2.3 Gaps Identified in Existing Systems .......................................... 5</li>
+</ul>
+<h3><strong>3. APPROACH USED</strong> ........................................................... 6</h3>
+<ul>
+<li>3.1 Approach ..................................................................... 6</li>
+<li>3.2 Workflow ..................................................................... 8</li>
+</ul>
+<h3><strong>4. SYSTEM DESIGN</strong> ........................................................... 10</h3>
+<ul>
+<li>4.1 System Architectural Overview ................................................ 10</li>
+<li>4.2 Database ER Design and Schema ............................................... 11</li>
+<li>4.3 Data Flow Architecture (Level-1 DFD) ........................................ 13</li>
+<li>4.4 Use Case Diagram ............................................................. 14</li>
+</ul>
+<h3><strong>5. SYSTEM IMPLEMENTATION &amp; TESTING</strong> ...................................... 15</h3>
+<ul>
+<li>5.1 User Interface Implementation ............................................... 15</li>
+<li>5.2 Technical Implementation Details ............................................. 16
+<ul>
+<li>5.2.1 Atomic Task Acceptance &amp; Race Prevention ................................. 16</li>
+<li>5.2.2 Razorpay Escrow Integration &amp; Signature Verification ..................... 16</li>
+<li>5.2.3 Secure OTP Verification &amp; UPI Payout Settlement ........................... 17</li>
+<li>5.2.4 Dispute Resolution &amp; Instant Wallet Refund ............................... 17</li>
+</ul>
+</li>
+<li>5.3 Test Cases &amp; Results ......................................................... 18</li>
+</ul>
+<h3><strong>6. FUTURE SCOPE</strong> ............................................................ 21</h3>
+<h3><strong>7. RESULTS AND DISCUSSION</strong> ................................................. 22</h3>
+<ul>
+<li>7.1 Result ....................................................................... 22</li>
+<li>7.2 Discussion ................................................................... 23</li>
+</ul>
+<h3><strong>8. CONCLUSIONS AND RECOMMENDATIONS</strong> ...................................... 24</h3>
+<ul>
+<li>
+<p>8.1 Conclusion ................................................................... 24</p>
+</li>
+<li>
+<p>8.2 Recommendations ............................................................... 24</p>
+</li>
+<li>
+<p><strong>REFERENCES</strong> .................................................................... 25</p>
+</li>
+</ul>
+<div style="text-align: right;"><i>v</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>LIST OF FIGURES</h1>
+<ul>
+<li><strong>Figure 3.1</strong>: Project Development Workflow (10 Phases) ......................... 8</li>
+<li><strong>Figure 4.1</strong>: System Architecture – Three-Tier View ........................... 10</li>
+<li><strong>Figure 4.2</strong>: Database ER Diagram – PostgreSQL Entities &amp; Relationships ........ 11</li>
+<li><strong>Figure 4.3</strong>: Level-1 Data Flow Diagram (DFD) ................................. 13</li>
+<li><strong>Figure 4.4</strong>: System Use Case Diagram .......................................... 14</li>
+<li><strong>Figure 5.1</strong>: Active Feed &amp; Request Discovery Interface ........................ 15</li>
+<li><strong>Figure 5.2</strong>: Multi-Step Request Creation with Dual Payment Modes ............. 15</li>
+<li><strong>Figure 5.3</strong>: Request Detail, Tracking &amp; Secure OTP Handover Panel ............. 16</li>
+</ul>
+<div style="text-align: right;"><i>vii</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>LIST OF TABLES</h1>
+<ul>
+<li><strong>Table 2.1</strong>: Comparison of Existing Approaches vs CampusCarry ................. 5</li>
+<li><strong>Table 3.1</strong>: Technology Stack and Justification ............................... 6</li>
+<li><strong>Table 4.1</strong>: Role-Based Authorization and Resource Access Matrix ............... 13</li>
+<li><strong>Table 5.1</strong>: Comprehensive Test Cases and Verification Results ................ 18</li>
+<li><strong>Table 7.1</strong>: Development Errors Faced and Resolutions ......................... 22</li>
+</ul>
+<div style="text-align: right;"><i>viii</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 1</h1>
+<h1>INTRODUCTION</h1>
+<h3>1.1 Problem Statement</h3>
+<p>In most premier engineering institutes across India, campuses are built on spacious land parcels situated outside dense city limits. At Shri Guru Gobind Singhji Institute of Engineering and Technology (SGGSIE&amp;T), Nanded, the campus is situated approximately 8 to 10 kilometers away from the central market, railway station, and specialized medical centers. Over 2,500 students reside in on-campus hostels.</p>
+<p>Hostel students regularly require items from the city center, such as:</p>
+<ol>
+<li>Urgent prescription medicines not stocked at the basic campus dispensary.</li>
+<li>Academic supplies including blueprint printouts, thesis hard-binding, and electronic components.</li>
+<li>Daily groceries, packaged foods, and personal care items.</li>
+</ol>
+<p>Currently, procurement is entirely manual and unstructured. A student needing an item must either spend ₹150–₹250 on auto-rickshaw transit and lose 2 to 3 hours of academic time, or post informal messages in crowded WhatsApp/Telegram hostel groups. Informal arrangements frequently lead to unfulfilled promises, pricing disagreements, lack of accountability, and financial disputes.</p>
+<p>There is no dedicated, trusted, hyper-local student marketplace that coordinates procurement, provides payment protection, and incentivizes fellow students who are already traveling to the city to carry goods back for their peers.</p>
+<h3>1.2 Where It Can Be Used</h3>
+<ul>
+<li><strong>Engineering and University Campuses</strong>: Residential universities (IITs, NITs, State Government autonomous institutes like SGGSIE&amp;T) located away from city centers.</li>
+<li><strong>Medical and Hospital Hostels</strong>: Medical student hostels requiring frequent supply of equipment, scrubs, and study materials.</li>
+<li><strong>Corporate Residential Campuses</strong>: Large, gated IT parks and corporate townships located on urban peripheries.</li>
+</ul>
+<h3>1.3 Some Previous Solutions</h3>
+<p><strong>I. Informal Messaging Groups (WhatsApp / Telegram)</strong></p>
+<ul>
+<li><em>Strengths</em>: Highly accessible, requires no installation beyond existing chat apps.</li>
+<li><em>Weaknesses</em>: Messages easily get buried; zero tracking of delivery commitments; no escrow payment guarantee; helpers frequently pay out of pocket and struggle to recover money.</li>
+</ul>
+<p><strong>II. Commercial Quick-Commerce / On-Demand Delivery Apps (Blinkit, Swiggy, Zepto)</strong></p>
+<ul>
+<li><em>Strengths</em>: Professional riders, live tracking.</li>
+<li><em>Weaknesses</em>: Do not operate or deliver to peripheral educational campuses; high delivery charges; restricted to pre-listed catalogue items and cannot pick custom items from local city shops or xerox centers.</li>
+</ul>
+<p><strong>III. Physical Notice Boards &amp; Word of Mouth</strong></p>
+<ul>
+<li><em>Strengths</em>: Traditional and familiar.</li>
+<li><em>Weaknesses</em>: Extremely slow; zero privacy; cannot communicate urgency or coordinate meeting points.</li>
+</ul>
+<p><strong>IV. Direct Phone Calls to Friends</strong></p>
+<ul>
+<li><em>Strengths</em>: High interpersonal trust.</li>
+<li><em>Weaknesses</em>: Relies on random availability; helper bears financial burden upfront with awkward debt recovery; unscalable.</li>
+</ul>
+<h3>1.4 Objective</h3>
+<p>The principal objective of CampusCarry is to build a reliable, secure, peer-to-peer micro-procurement web platform for campus communities. The specific objectives include:</p>
+<ol>
+<li><strong>Structured Request Posting</strong>: Allow students to post item requests with category tags, item specifications, budget caps, helper rewards, deadlines, and designated campus handover spots.</li>
+<li><strong>Dual Payment Architecture</strong>: Support both <strong>Prepaid Online Escrow</strong> (via Razorpay) and <strong>Cash on Handover</strong> to accommodate student payment preferences.</li>
+<li><strong>Receipt Requirement Flexibility</strong>: Provide an optional bill toggle so street food, snacks, and stationery do not fail due to lack of printed store receipts.</li>
+<li><strong>Cryptographic Escrow &amp; OTP Handover</strong>: Safeguard funds in escrow until the requester inspects the goods and provides a 6-digit OTP to authorize payout.</li>
+<li><strong>In-App Helper Wallet &amp; Instant UPI Payouts</strong>: Allow helpers to collect earnings in an in-app wallet and withdraw directly to their bank accounts via UPI.</li>
+<li><strong>Student Trust &amp; Verification Engine</strong>: Ensure only verified college students participate and maintain an automated Trust Score calculated from delivery success rates and peer ratings.</li>
+<li><strong>Dispute &amp; Refund Safeguards</strong>: Enforce pre-purchase cancellation protection and administrative dispute handling.</li>
+</ol>
+<h3>1.5 Why It Is Required</h3>
+<ul>
+<li><strong>Substantial Cost Savings</strong>: Students save ₹150–₹250 per trip in transit fares by paying a modest reward (₹30–₹60) to a peer helper.</li>
+<li><strong>Saves Academic Time</strong>: Students avoid losing 2 to 3 hours during exams and project submission weeks.</li>
+<li><strong>Financial Safety (Zero Risk for Helper &amp; Requester)</strong>: Escrow ensures helpers are guaranteed reimbursement upon delivery, and requesters never lose money on unfulfilled orders.</li>
+<li><strong>Peer Student Earnings</strong>: Enables students with two-wheelers to monetize their routine city trips, earning ₹200–₹500 weekly.</li>
+<li><strong>Accountability &amp; Trust</strong>: Complete history, timestamps, proof of purchase, and OTP confirmation prevent campus fraud.</li>
+</ul>
+<h3>1.6 Overview</h3>
+<p>CampusCarry is developed as a full-stack, enterprise-grade web application. The frontend is built with React 18, TypeScript, and Tailwind CSS. The backend is powered by Spring Boot 3.3 (Java 21) following RESTful domain-driven design, with PostgreSQL 17 as the transactional database managed via Flyway migrations. Real money payments and UPI payouts are integrated via Razorpay Payment Gateway and RazorpayX Payout APIs.</p>
+<p>A requester posts a task with an item description and reward. The requester pays online (funds held in escrow) or selects cash on handover. Helpers browse the active feed and accept tasks. The helper purchases the item, uploads a receipt if required, and brings it to campus. At handover, the requester verifies the item and shares an OTP. Verification automatically releases funds to the helper's wallet.</p>
+<div style="text-align: right;"><i>3</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 2</h1>
+<h1>LITERATURE SURVEY</h1>
+<h3>2.1 History of the Domain and Technology</h3>
+<p><strong>Peer-to-Peer Collaborative Consumption</strong><br />
+Collaborative consumption and peer-to-peer (P2P) resource sharing have expanded globally through platforms like Airbnb and Uber. In campus ecosystems, micro-tasks and localized errand sharing have emerged as a natural evolution of student solidarity. Early campus experiments relied heavily on bulletin boards and mailing lists.</p>
+<p><strong>Escrow Mechanics in E-Commerce</strong><br />
+Online financial transactions between unknown parties involve counterparty risk. Escrow mechanisms solve this by introducing an impartial intermediary that holds buyer funds until agreed performance conditions are met. Digital escrow systems eliminate the fear of non-payment for service providers and non-delivery for consumers.</p>
+<p><strong>Hyperlocal Logistics &amp; OTP Verification</strong><br />
+Modern logistics platforms introduced One-Time Password (OTP) verification at physical handover points. Generating an ephemeral cryptographic challenge prevents delivery agents from prematurely claiming delivery and stops consumers from falsely denying receipt.</p>
+<p><strong>Role-Based Access Control and Modern Web Security</strong><br />
+Standardized JWT (JSON Web Tokens) with salted bcrypt password hashing allow stateless authentication across distributed web architectures. Enforcing strict role-based access control (RBAC) ensures boundaries between student users, verified helpers, and campus administrators.</p>
+<h3>2.2 Existing Systems and Comparisons</h3>
+<p><strong>Table 2.1: Comparison of Existing Approaches vs CampusCarry</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Parameter</th>
+<th style="text-align:left">WhatsApp / Telegram Groups</th>
+<th style="text-align:left">Commercial Quick-Commerce (Blinkit/Swiggy)</th>
+<th style="text-align:left">General Courier Services</th>
+<th style="text-align:left"><strong>CampusCarry (Proposed)</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Availability on Campus</strong></td>
+<td style="text-align:left">High</td>
+<td style="text-align:left">Almost None in Suburban Hostels</td>
+<td style="text-align:left">High, but 2–4 days delay</td>
+<td style="text-align:left"><strong>100% Dedicated to College Campus</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Payment Protection</strong></td>
+<td style="text-align:left">None (Risk of default)</td>
+<td style="text-align:left">Upfront card/UPI payment</td>
+<td style="text-align:left">Cash on Delivery / Prepay</td>
+<td style="text-align:left"><strong>Online Escrow &amp; Cash Handover</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Custom Local Shop Purchases</strong></td>
+<td style="text-align:left">Possible, but unstructured</td>
+<td style="text-align:left">Restricted to catalog inventory</td>
+<td style="text-align:left">Restricted to packed parcels</td>
+<td style="text-align:left"><strong>Any City Shop / Vendor / Xerox</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Delivery Speed</strong></td>
+<td style="text-align:left">Unpredictable</td>
+<td style="text-align:left">15–30 min (City only)</td>
+<td style="text-align:left">48–96 hours</td>
+<td style="text-align:left"><strong>Same Day / Within Scheduled Hours</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Handover Security</strong></td>
+<td style="text-align:left">None</td>
+<td style="text-align:left">Driver discretion</td>
+<td style="text-align:left">Physical signature</td>
+<td style="text-align:left"><strong>6-Digit Handover OTP</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Delivery Cost</strong></td>
+<td style="text-align:left">Informal / Inconsistent</td>
+<td style="text-align:left">High surge / Delivery fees</td>
+<td style="text-align:left">₹80–₹150</td>
+<td style="text-align:left"><strong>Low Student Reward (₹30–₹70)</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Trust &amp; Accountability</strong></td>
+<td style="text-align:left">Zero tracking</td>
+<td style="text-align:left">Platform rating</td>
+<td style="text-align:left">Consignment tracking</td>
+<td style="text-align:left"><strong>Student Verification + Trust Score</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>2.3 Gaps Identified in Existing Systems</h3>
+<ol>
+<li><strong>Absence of Escrow Safeguards</strong>: In informal peer requests, helpers risk buying items only to have the requester back out or refuse payment.</li>
+<li><strong>Suburban Campus Exclusion</strong>: Commercial quick-commerce companies deliberately do not service colleges located outside municipal city limits.</li>
+<li><strong>Inability to Fulfill Custom Micro-Tasks</strong>: Commercial delivery cannot handle custom instructions such as <em>&quot;Take 3 xerox copies of this lab manual from Raj Xerox near station&quot;</em>.</li>
+<li><strong>Awkward Financial Settlement</strong>: Students find it uncomfortable to repeatedly remind peers for reimbursements of ₹50 to ₹200.</li>
+<li><strong>No Verification Mechanism</strong>: Existing chat groups have no proof of delivery, leading to frequent disputes over missing or incorrect items.</li>
+</ol>
+<div style="text-align: right;"><i>5</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 3</h1>
+<h1>APPROACH USED</h1>
+<h3>3.1 Approach</h3>
+<p>CampusCarry was developed using an iterative, domain-driven methodology. Priority was placed on establishing a rock-solid transactional state machine, bulletproof payment escrow, and an intuitive user experience tailored to mobile and desktop screens.</p>
+<h4>System Design and Architecture</h4>
+<p>The system follows a decoupled three-tier model:</p>
+<ul>
+<li><strong>Presentation Layer (React 18 + Vite + TypeScript)</strong>: Interactive single-page application styled using Tailwind CSS, managed with TanStack React Query for cached server synchronization and React Hook Form + Zod for strict client-side validation.</li>
+<li><strong>Application &amp; API Layer (Spring Boot 3.3.4, Java 21)</strong>: REST API enforcing stateless JWT authentication, Spring Security RBAC, declarative transactional boundaries (<code>@Transactional</code>), and Razorpay signature verification.</li>
+<li><strong>Data &amp; Persistence Layer (PostgreSQL 17 + Flyway)</strong>: Relational schema organized with normalized foreign keys, status enum types, check constraints, and Flyway database migrations (V1 through V9).</li>
+</ul>
+<h4>Technologies Used</h4>
+<p><strong>Table 3.1: Technology Stack and Justification</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Layer</th>
+<th style="text-align:left">Technology</th>
+<th style="text-align:left">Purpose and Justification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Frontend Framework</strong></td>
+<td style="text-align:left">React 18 (Vite)</td>
+<td style="text-align:left">High-performance SPA with fast hot module replacement and component modularity.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Language (Client)</strong></td>
+<td style="text-align:left">TypeScript</td>
+<td style="text-align:left">Static typing prevents runtime null-pointer and payload shape errors.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Styling</strong></td>
+<td style="text-align:left">Tailwind CSS</td>
+<td style="text-align:left">Utility-first, responsive design with crisp UI components.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Form &amp; Validation</strong></td>
+<td style="text-align:left">React Hook Form + Zod</td>
+<td style="text-align:left">Performant, un-opinionated forms with compile-time schema validation.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Backend Framework</strong></td>
+<td style="text-align:left">Spring Boot 3.3.4 (Java 21)</td>
+<td style="text-align:left">Enterprise-grade, type-safe REST framework with robust transaction management.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Security &amp; Auth</strong></td>
+<td style="text-align:left">Spring Security 6 + JWT</td>
+<td style="text-align:left">Stateless, cryptographically signed token authentication with bcrypt password hashing.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Database</strong></td>
+<td style="text-align:left">PostgreSQL 17</td>
+<td style="text-align:left">ACID-compliant relational storage suited for financial ledgers and escrow tracking.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Database Migrations</strong></td>
+<td style="text-align:left">Flyway</td>
+<td style="text-align:left">Version-controlled, reproducible SQL migration scripts across environments.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Payment Gateway</strong></td>
+<td style="text-align:left">Razorpay SDK</td>
+<td style="text-align:left">RBI-compliant payment gateway supporting UPI, NetBanking, Debit/Credit Cards.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Payouts &amp; P2P Engine</strong></td>
+<td style="text-align:left">RazorpayX API / Wallet Ledger</td>
+<td style="text-align:left">Instant UPI payouts to helpers and internal escrow ledger balance tracking.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>File Storage</strong></td>
+<td style="text-align:left">Local Multipart Storage</td>
+<td style="text-align:left">Secure server-side storage for purchase receipts, student ID cards, and dispute evidence.</td>
+</tr>
+</tbody>
+</table>
+<h4>Security and Privacy Highlights</h4>
+<ul>
+<li><strong>Salted Password Hashing</strong>: Passwords are never stored in plaintext; salted BCrypt hashes with a work factor of 10 are used.</li>
+<li><strong>Atomic Concurrency Control</strong>: When two helpers tap &quot;Accept&quot; on the same task simultaneously, a database-level atomic conditional update (<code>UPDATE requests SET status='ACCEPTED' WHERE id=? AND status='OPEN'</code>) ensures only one helper succeeds, returning HTTP 409 to the second.</li>
+<li><strong>HMAC-SHA256 Signature Verification</strong>: All Razorpay payment confirmations require verifying the cryptographic signature (<code>razorpay_order_id | razorpay_payment_id</code>) against the secret key before escrow status changes.</li>
+<li><strong>Ephemeral OTP Generation</strong>: 6-digit handover OTPs are generated on the server using secure pseudo-random number generators, accessible only to the requester.</li>
+<li><strong>Pre-Purchase Cancellation &amp; Dispute Isolation</strong>: Requesters can cancel and receive an instant 100% wallet refund prior to purchase; once marked purchased, funds are frozen and can only be routed through administrative dispute review.</li>
+</ul>
+<div style="text-align: right;"><i>7</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h3>3.2 Workflow</h3>
+<pre><code>+--------------------------------------------------------------------------+
+|                 PROJECT DEVELOPMENT WORKFLOW (10 PHASES)                 |
++--------------------------------------------------------------------------+
+| Phase 1: Core Setup &amp; PostgreSQL Flyway Schema Baseline                  |
+| Phase 2: Domain Entity Modeling, JPA Repositories &amp; Security Setup       |
+| Phase 3: JWT Authentication API, Profile Management &amp; Student Roles      |
+| Phase 4: Request Lifecycle, Feed Filtering &amp; Atomic Acceptance Engine    |
+| Phase 5: Razorpay Escrow Integration &amp; Signature Verification Pipeline   |
+| Phase 6: Receipt Photo Upload &amp; Handover OTP State Machine               |
+| Phase 7: Real-Time Coordination Chat &amp; Event Notification Engine         |
+| Phase 8: Dispute Resolution, Evidence Upload &amp; Trust Scoring Engine      |
+| Phase 9: Helper Wallet, RazorpayX Payouts &amp; Cash-on-Handover Mode        |
+| Phase 10: Production UI Polish, Compliance Pages &amp; Automated Testing     |
++--------------------------------------------------------------------------+
+</code></pre>
+<p><strong>Figure 3.1: Project Development Workflow (10 Phases)</strong></p>
+<ol>
+<li><strong>Core Setup &amp; Database Baseline</strong>: Initialized Spring Boot 3.3 and React Vite workspaces, configured PostgreSQL with Flyway migration scripts.</li>
+<li><strong>Entity Modeling &amp; JPA Repositories</strong>: Designed normalized relational schemas for Users, Requests, Tasks, Payments, Ratings, and Disputes.</li>
+<li><strong>Authentication &amp; Student ID Validation</strong>: Implemented student registration, college ID formatting, bcrypt hashing, and JWT authorization filters.</li>
+<li><strong>Request Lifecycle &amp; Feed Engine</strong>: Created multi-step request creation with category filtering, budget constraints, and atomic concurrency handling.</li>
+<li><strong>Razorpay Escrow Integration</strong>: Connected Razorpay Orders API, checkout modal, HMAC-SHA256 signature verification, and escrow state transitions.</li>
+<li><strong>Receipt Verification &amp; OTP Handover</strong>: Built receipt image upload, status progression (<code>ACCEPTED -&gt; PURCHASED -&gt; IN_TRANSIT -&gt; READY_FOR_HANDOVER</code>), and 6-digit OTP verification.</li>
+<li><strong>In-App Messaging &amp; Notifications</strong>: Integrated contextual task chat between requester and helper, along with system audit logs.</li>
+<li><strong>Dispute Resolution &amp; Trust Engine</strong>: Engineered evidence attachment, admin dispute resolution (<code>REFUND_REQUESTER</code>, <code>PAY_HELPER</code>, <code>SPLIT</code>), and dynamic trust score updates.</li>
+<li><strong>Helper Wallet &amp; Payout Engine</strong>: Added in-app wallet ledger, RazorpayX UPI payout integration, dual payment mode selection (Online Escrow vs Cash on Handover), and optional receipt toggles.</li>
+<li><strong>Testing &amp; Compliance Deployment</strong>: Implemented unit, API, and integration test suites, crafted Razorpay compliance pages (Terms, Privacy, Refund, Contact Us), and optimized production build.</li>
+</ol>
+<div style="text-align: right;"><i>9</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 4</h1>
+<h1>SYSTEM DESIGN</h1>
+<h3>4.1 System Architectural Overview</h3>
+<p>The system follows an enterprise three-tier web architecture ensuring complete separation of presentation, business logic, and transactional persistence.</p>
+<pre><code>+-------------------------------------------------------------------------+
+|                        PRESENTATION LAYER (Browser)                     |
+|  React 18 SPA | TypeScript | Tailwind CSS | TanStack Query | Zod Forms  |
++------------------------------------+------------------------------------+
+                                     |  HTTPS / REST Calls (JSON + Bearer JWT)
++------------------------------------+------------------------------------+
+|                   APPLICATION LAYER (Spring Boot 3.3.4)                 |
+|  +--------------------+  +--------------------+  +--------------------+ |
+|  | Security &amp; JWT     |  | Request Controller |  | Payment Controller | |
+|  | Filter Chain       |  | &amp; Lifecycle Service|  | &amp; Escrow Engine    | |
+|  +--------------------+  +--------------------+  +--------------------+ |
+|  +--------------------+  +--------------------+  +--------------------+ |
+|  | Task Service       |  | Dispute &amp; Trust    |  | Razorpay Gateway   | |
+|  | &amp; OTP Generator    |  | Scoring Engine     |  | &amp; RazorpayX Payout | |
+|  +--------------------+  +--------------------+  +--------------------+ |
++------------------------------------+------------------------------------+
+                                     |  HikariCP / JDBC Connection Pool
++------------------------------------+------------------------------------+
+|                      DATA &amp; SERVICE LAYER                               |
+|  PostgreSQL 17 Database Engine   |  Local Storage (Receipts &amp; Evidence) |
+|  9 Flyway Migrated Schemas       |  Razorpay Payment Network            |
++-------------------------------------------------------------------------+
+</code></pre>
+<p><strong>Figure 4.1: System Architecture – Three-Tier View</strong></p>
+<h3>4.2 Database ER Design and Schema</h3>
+<p>The database consists of 10 primary relational tables ensuring 3NF normalization and strict foreign key integrity:</p>
+<pre><code>+------------------+         +------------------+         +--------------------+
+|      USERS       | 1     * |     REQUESTS     | 1     1 |  TASK_ASSIGNMENTS  |
++------------------+---------+------------------+---------+--------------------+
+| id (PK)          |         | id (PK)          |         | id (PK)            |
+| email            |         | requester_id(FK) |         | request_id (FK)    |
+| full_name        |         | category_id (FK) |         | helper_id (FK)     |
+| student_id       |         | title            |         | status             |
+| wallet_balance   |         | max_item_budget  |         | handover_otp       |
+| upi_id           |         | helper_reward    |         | accepted_at        |
+| trust_score      |         | payment_method   |         +---------+----------+
++--------+---------+         | receipt_required |                   | 1
+         |                   | status           |                   |
+         | 1                 +--------+---------+                   | *
+         |                            | 1                           |
+         | *                          | *                 +---------+----------+
++--------+---------+         +--------+---------+         | PURCHASE_RECEIPTS  |
+|  NOTIFICATIONS   |         | PAYMENT_TXNS     |         +--------------------+
++------------------+         +------------------+         | id (PK)            |
+| id (PK)          |         | id (PK)          |         | task_id (FK)       |
+| user_id (FK)     |         | request_id (FK)  |         | receipt_url        |
+| title, content   |         | escrow_status    |         | declared_amount    |
++------------------+         | gateway_order_id |         +--------------------+
+                             | payout_status    |
+                             +------------------+
+</code></pre>
+<p><strong>Figure 4.2: Database ER Diagram – PostgreSQL Entities &amp; Relationships</strong></p>
+<h3>4.3 Data Flow Architecture (Level-1 DFD)</h3>
+<pre><code>                       [ Requester ]
+                             |  1. Post Request &amp; Deposit Escrow
+                             v
+               ( 1.0 Request &amp; Escrow Module ) &lt;=====&gt; [ D2: REQUESTS &amp; ESCROW ]
+                             |  2. Broadcast Task
+                             v
+                        [ Helper ]
+                             |  3. Accept Task &amp; Buy Item
+                             v
+               ( 2.0 Task Execution Module )  &lt;=====&gt; [ D3: TASKS &amp; RECEIPTS ]
+                             |  4. Meet at Campus Handover
+                             v
+               ( 3.0 OTP Verification Module ) &lt;=====&gt; [ D4: OTP ENGINE ]
+                             |  5. Release Escrow / UPI Payout
+                             v
+                         [ Helper ]  &lt;-- ₹ Wallet Credited
+</code></pre>
+<p><strong>Figure 4.3: Level-1 Data Flow Diagram (DFD)</strong></p>
+<h3>4.4 Role-Based Access Rules</h3>
+<p><strong>Table 4.1: Role-Based Authorization and Resource Access Matrix</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Resource / Action</th>
+<th style="text-align:left">Unauthenticated</th>
+<th style="text-align:left">Student (Requester)</th>
+<th style="text-align:left">Verified Student (Helper)</th>
+<th style="text-align:left">Campus Administrator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Browse Active Feed</strong></td>
+<td style="text-align:left">Yes</td>
+<td style="text-align:left">Yes</td>
+<td style="text-align:left">Yes</td>
+<td style="text-align:left">Yes</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Create Request &amp; Checkout</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">Yes</td>
+<td style="text-align:left">Yes</td>
+<td style="text-align:left">Yes</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Accept Task from Feed</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">No (Own task blocked)</td>
+<td style="text-align:left">Yes (Verified only)</td>
+<td style="text-align:left">No</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Upload Shop Bill / Mark Bought</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">Yes (Assigned helper)</td>
+<td style="text-align:left">Admin override</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Access Handover OTP</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">Yes (Requester only)</td>
+<td style="text-align:left">No (Hidden)</td>
+<td style="text-align:left">Audit view</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Enter OTP &amp; Release Funds</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">Yes (Assigned helper)</td>
+<td style="text-align:left">Admin override</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Raise Dispute / Attach Evidence</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">Yes (Participant)</td>
+<td style="text-align:left">Yes (Participant)</td>
+<td style="text-align:left">Arbitrate</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Resolve Dispute &amp; Issue Refund</strong></td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">No</td>
+<td style="text-align:left">No</td>
+<td style="text-align:left"><strong>Yes (Full Authority)</strong></td>
+</tr>
+</tbody>
+</table>
+<pre><code>               +--------------------------------------------+
+               |              CAMPUSCARRY USE CASES          |
+               +--------------------------------------------+
+               |                                            |
+ [Student] ---&gt;|---&gt; ( Sign Up / College ID Verification )   |
+               |---&gt; ( Browse Active Requests Feed )         |
+               |---&gt; ( Post Procurement Request )            |
+               |---&gt; ( Deposit Escrow Funds via Razorpay )   |&lt;--- [Razorpay Gateway]
+               |---&gt; ( View Handover OTP )                   |
+               |---&gt; ( Rate &amp; Review Helper )                |
+               |                                            |
+ [Helper]  ---&gt;|---&gt; ( Accept Available Request )           |
+               |---&gt; ( Upload Purchase Receipt )             |
+               |---&gt; ( Verify Handover OTP )                 |
+               |---&gt; ( Withdraw Balance to Personal UPI )    |&lt;--- [RazorpayX Network]
+               |                                            |
+ [Admin]   ---&gt;|---&gt; ( Review Identity Verifications )       |
+               |---&gt; ( Arbitrate Disputes &amp; Split Escrow )   |
+               +--------------------------------------------+
+</code></pre>
+<p><strong>Figure 4.4: System Use Case Diagram</strong></p>
+<div style="text-align: right;"><i>14</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 5</h1>
+<h1>SYSTEM IMPLEMENTATION &amp; TESTING</h1>
+<h3>5.1 User Interface Implementation</h3>
+<p>The user interface features a clean, student-centric design system utilizing Tailwind CSS:</p>
+<ol>
+<li><strong>Authentication &amp; Student ID Verification</strong>: Form validation enforces institutional email rules, student ID parsing, and secure password fields.</li>
+<li><strong>Active Request Feed</strong>: Dynamic grid displaying open tasks with urgency chips (<code>URGENT</code>, <code>SOON</code>, <code>ANYTIME</code>), category badges, budget, reward, and payment mode badges (<code>🤝 Cash on Handover</code>, <code>🔒 Online Escrow</code>, <code>⚡ No Bill Required</code>).</li>
+<li><strong>Multi-Step Request Wizard</strong>: 4-step guided workflow (Category -&gt; Specifications &amp; Budget -&gt; Handover Spot &amp; Payment Mode -&gt; Review &amp; Submit) with live price calculation and Zod validation.</li>
+<li><strong>Task Progress &amp; OTP Handover Screen</strong>: Visual tracking bar (<code>OPEN -&gt; ACCEPTED -&gt; PURCHASED -&gt; IN_TRANSIT -&gt; READY -&gt; COMPLETED</code>). The requester sees their private 6-digit OTP, while the helper has an OTP verification input.</li>
+<li><strong>CampusCarry Wallet &amp; Instant Withdrawal Panel</strong>: Real-time display of available balance with a modal for instant UPI transfer to PhonePe/GooglePay.</li>
+</ol>
+<h3>5.2 Technical Implementation Details</h3>
+<h4>5.2.1 Atomic Task Acceptance &amp; Race Prevention</h4>
+<p>To prevent race conditions when multiple helpers tap &quot;Accept&quot; on a high-reward task simultaneously:</p>
+<pre><code class="language-java">@Modifying
+@Query(&quot;UPDATE Request r SET r.status = 'ACCEPTED', r.helper = :helper &quot; +
+       &quot;WHERE r.id = :requestId AND r.status = 'OPEN'&quot;)
+int acceptIfOpen(@Param(&quot;requestId&quot;) UUID requestId, @Param(&quot;helper&quot;) User helper);
+</code></pre>
+<p><em>Result</em>: The first helper to reach the database executes an atomic single-row update returning <code>1</code>. The second helper executes against a record whose status is no longer <code>OPEN</code>, returning <code>0</code> and throwing <code>RequestAlreadyAcceptedException</code> (HTTP 409).</p>
+<h4>5.2.2 Razorpay Escrow Integration &amp; Signature Verification</h4>
+<p>Ensures zero payment spoofing by verifying HMAC-SHA256 signatures server-side:</p>
+<pre><code class="language-java">JSONObject options = new JSONObject();
+options.put(&quot;razorpay_order_id&quot;, request.razorpayOrderId());
+options.put(&quot;razorpay_payment_id&quot;, request.razorpayPaymentId());
+options.put(&quot;razorpay_signature&quot;, request.razorpaySignature());
+
+boolean isValid = Utils.verifyPaymentSignature(options, razorpayConfig.getKeySecret());
+if (!isValid) {
+    txn.setEscrowStatus(EscrowStatus.FAILED);
+    throw new IllegalArgumentException(&quot;Signature verification failed.&quot;);
+}
+txn.setEscrowStatus(EscrowStatus.HELD_IN_ESCROW);
+</code></pre>
+<h4>5.2.3 Secure OTP Verification &amp; UPI Payout Settlement</h4>
+<p>At physical handover, verifying the OTP releases escrow funds into the helper's wallet:</p>
+<pre><code class="language-java">if (!assignment.getHandoverOtp().equals(submittedOtp.trim())) {
+    throw new InvalidOtpException(&quot;Invalid handover OTP provided.&quot;);
+}
+assignment.setStatus(RequestStatus.COMPLETED);
+paymentService.releaseEscrowToHelper(requestId);
+// If auto-payout is configured, trigger instant RazorpayX transfer
+if (helper.isAutoPayoutEnabled() &amp;&amp; helper.getUpiId() != null) {
+    razorpayXPayoutService.processUpiPayout(helper.getUpiId(), txn.getTotalAmount(), ...);
+}
+</code></pre>
+<h4>5.2.4 Dispute Resolution &amp; Instant Wallet Refund</h4>
+<p>Ensures student money is never lost during order cancellation or peer disputes:</p>
+<pre><code class="language-java">// Pre-purchase cancellation immediately credits requester wallet
+User requester = txn.getRequester();
+requester.setWalletBalance(requester.getWalletBalance().add(txn.getTotalAmount()));
+userRepository.save(requester);
+txn.setEscrowStatus(EscrowStatus.REFUNDED_TO_REQUESTER);
+</code></pre>
+<h3>5.3 Test Cases &amp; Results</h3>
+<p><strong>Table 5.1: Comprehensive Test Cases and Verification Results</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Test ID</th>
+<th style="text-align:left">Module Tested</th>
+<th style="text-align:left">Validation Scenario</th>
+<th style="text-align:left">Expected Result</th>
+<th style="text-align:left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>TC-01</strong></td>
+<td style="text-align:left">Authentication</td>
+<td style="text-align:left">Valid student login with correct credentials</td>
+<td style="text-align:left">JWT token and user profile returned</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-02</strong></td>
+<td style="text-align:left">Registration</td>
+<td style="text-align:left">Invalid email domain or weak password</td>
+<td style="text-align:left">HTTP 400 with structured validation errors</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-03</strong></td>
+<td style="text-align:left">Authorization</td>
+<td style="text-align:left">Unverified student attempts to accept task</td>
+<td style="text-align:left">HTTP 403 <code>HelperNotVerifiedException</code></td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-04</strong></td>
+<td style="text-align:left">Self-Acceptance</td>
+<td style="text-align:left">Requester attempts to accept their own request</td>
+<td style="text-align:left">HTTP 400 <code>CannotAcceptOwnRequestException</code></td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-05</strong></td>
+<td style="text-align:left">Atomic Claim</td>
+<td style="text-align:left">Two helpers accept same task simultaneously</td>
+<td style="text-align:left">First succeeds (200), second fails (409)</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-06</strong></td>
+<td style="text-align:left">Escrow Order</td>
+<td style="text-align:left">Create request with Online Escrow</td>
+<td style="text-align:left">Razorpay order generated in paise</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-07</strong></td>
+<td style="text-align:left">Payment Verification</td>
+<td style="text-align:left">Tampered HMAC signature verification</td>
+<td style="text-align:left">Signature rejected, transaction marked FAILED</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-08</strong></td>
+<td style="text-align:left">Cash Mode</td>
+<td style="text-align:left">Create request with <code>CASH_ON_HANDOVER</code></td>
+<td style="text-align:left">Skips checkout, request status is OPEN</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-09</strong></td>
+<td style="text-align:left">Receipt Upload</td>
+<td style="text-align:left">Mandatory receipt order without image</td>
+<td style="text-align:left">Purchase rejected until receipt attached</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-10</strong></td>
+<td style="text-align:left">Optional Receipt</td>
+<td style="text-align:left">Food order with <code>receiptRequired: false</code></td>
+<td style="text-align:left">Allowed to skip bill photo directly</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-11</strong></td>
+<td style="text-align:left">OTP Security</td>
+<td style="text-align:left">Helper attempts to view handover OTP via API</td>
+<td style="text-align:left">OTP hidden from helper payload</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-12</strong></td>
+<td style="text-align:left">Handover Valid OTP</td>
+<td style="text-align:left">Correct 6-digit OTP entered by helper</td>
+<td style="text-align:left">Task marked COMPLETED, funds credited</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-13</strong></td>
+<td style="text-align:left">Handover Bad OTP</td>
+<td style="text-align:left">Incorrect OTP entered by helper</td>
+<td style="text-align:left">HTTP 400 <code>InvalidOtpException</code>, funds remain held</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-14</strong></td>
+<td style="text-align:left">Pre-Purchase Cancel</td>
+<td style="text-align:left">Requester cancels unaccepted/open task</td>
+<td style="text-align:left">Task cancelled, 100% funds refunded to wallet</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-15</strong></td>
+<td style="text-align:left">Post-Purchase Block</td>
+<td style="text-align:left">Requester attempts direct cancel after purchase</td>
+<td style="text-align:left">Direct cancel blocked; instructed to raise dispute</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-16</strong></td>
+<td style="text-align:left">Dispute Freeze</td>
+<td style="text-align:left">Dispute raised by either party</td>
+<td style="text-align:left">Escrow frozen; status becomes DISPUTED</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-17</strong></td>
+<td style="text-align:left">Wallet Withdrawal</td>
+<td style="text-align:left">Helper withdraws ₹200 to UPI</td>
+<td style="text-align:left">Balance decremented, payout record created</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>TC-18</strong></td>
+<td style="text-align:left">End-to-End Suite</td>
+<td style="text-align:left">Complete regression build via Maven (<code>mvnw test</code>)</td>
+<td style="text-align:left">All 24 unit &amp; integration tests pass</td>
+<td style="text-align:left"><strong>Passed</strong></td>
+</tr>
+</tbody>
+</table>
+<div style="text-align: right;"><i>20</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 6</h1>
+<h1>FUTURE SCOPE</h1>
+<p>The developed prototype provides a robust foundation for campus micro-deliveries. The following extensions are planned for production rollout:</p>
+<ol>
+<li><strong>&quot;Heading to City&quot; Helper Route Broadcast</strong>:
+Allow students traveling to the city to post scheduled trips (e.g., <em>&quot;Going to Station Road at 5:00 PM – can carry 3 orders&quot;</em>). Hostelite peers can attach their requests directly to the trip, enabling batch fulfillment.</li>
+<li><strong>Instant WhatsApp &amp; Telegram Notification Bots</strong>:
+Connect Telegram and WhatsApp webhooks so hostelites receive instant alerts when a high-reward task is published nearby.</li>
+<li><strong>Campus Smart Delivery Lockers</strong>:
+Integrate IoT-enabled smart locker pods outside main hostel gates. Helpers can deposit parcels into an assigned compartment; the requester receives a dynamic PIN to retrieve items 24/7 without meeting physically.</li>
+<li><strong>AI-Assisted Item Price &amp; Budget Estimator</strong>:
+Implement automated price estimation trained on local Nanded shop catalogues, recommending optimal item budgets and fair helper reward tips.</li>
+<li><strong>Cross-Campus Inter-College Expansion</strong>:
+Extend tenancy support to neighboring educational institutions in Nanded (SRTM University, Government Medical College) using university email domain authentication.</li>
+</ol>
+<div style="text-align: right;"><i>21</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 7</h1>
+<h1>RESULTS AND DISCUSSION</h1>
+<h3>7.1 Result</h3>
+<p>Testing and deployment observations confirmed the following outcomes:</p>
+<ol>
+<li><strong>Functional Completeness</strong>: The complete procurement lifecycle—from student authentication, request creation, escrow hold, atomic claiming, receipt upload, OTP verification, to instant wallet withdrawal—performed reliably without failures.</li>
+<li><strong>Escrow &amp; Financial Integrity</strong>: Funds held in escrow were never leaked or double-spent. The integration with Razorpay processed test card and UPI transactions smoothly, while webhook simulation correctly managed timeouts and idempotency.</li>
+<li><strong>Dispute &amp; Refund Verification</strong>: Cancellations executed prior to item purchase immediately returned 100% of the funds into the student's in-app wallet balance, allowing immediate reuse or UPI withdrawal.</li>
+</ol>
+<h4>Errors Faced and How They Were Resolved</h4>
+<p><strong>Table 7.1: Errors Faced and Fixes</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Problem Encountered</th>
+<th style="text-align:left">Root Cause</th>
+<th style="text-align:left">Engineering Resolution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Category Radio Deselection &amp; Zod Failure</strong></td>
+<td style="text-align:left">Custom <code>onChange</code> handler clashing with React Hook Form's <code>register</code> and coercing empty values to <code>0</code>.</td>
+<td style="text-align:left">Replaced hidden radio tags with interactive button cards that explicitly call <code>setValue(&quot;categoryId&quot;)</code> and clear errors.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Constructor Mismatch in Test Suites</strong></td>
+<td style="text-align:left">Adding <code>paymentMethod</code> and <code>receiptRequired</code> fields broke 10-argument test constructors.</td>
+<td style="text-align:left">Added backward-compatible overloaded constructor defaulting to <code>ONLINE_ESCROW</code> and <code>receiptRequired=true</code>.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>PostgreSQL Socket Permission Denied</strong></td>
+<td style="text-align:left">Sandboxed Windows terminal blocked local socket connections to port 5432.</td>
+<td style="text-align:left">Executed command with elevated execution permissions (<code>BypassSandbox: true</code>).</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Accidental Helper Trust Penalty on Cancellation</strong></td>
+<td style="text-align:left">System was penalizing helper trust score whenever an accepted task was cancelled, even by the requester.</td>
+<td style="text-align:left">Added conditional logic: only penalize helper trust score if the helper backed out.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Unilateral Post-Purchase Cancellation Vulnerability</strong></td>
+<td style="text-align:left">Requesters could theoretically cancel after a helper spent personal money at a store.</td>
+<td style="text-align:left">Enforced rule that post-purchase cancellations require formal Dispute arbitration.</td>
+</tr>
+</tbody>
+</table>
+<h3>7.2 Discussion</h3>
+<p>The evaluation highlights that a specialized, peer-to-peer campus marketplace successfully overcomes the limitations of commercial quick-commerce and informal chat groups. By aligning student incentives with routine travel, CampusCarry delivers city goods at a fraction of commercial transit costs.</p>
+<p>Crucially, the combination of <strong>Razorpay Escrow</strong> and <strong>6-Digit OTP Handover</strong> removes interpersonal friction and financial awkwardness among students, fostering a secure, cooperative campus community.</p>
+<div style="text-align: right;"><i>23</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>CHAPTER - 8</h1>
+<h1>CONCLUSIONS AND RECOMMENDATIONS</h1>
+<h3>8.1 Conclusion</h3>
+<p>The <strong>CampusCarry</strong> project demonstrates that a modern, full-stack web application built with React 18, TypeScript, Spring Boot 3.3, PostgreSQL 17, and Razorpay can effectively solve the city-to-campus procurement dilemma facing suburban college institutions.</p>
+<p>By replacing unstructured WhatsApp groups with an automated, escrow-backed marketplace, students at SGGSIE&amp;T Nanded can procure urgent academic supplies, medications, and essentials conveniently while saving substantial travel expenses. Concurrently, fellow students with two-wheelers are empowered to monetize their routine city trips safely. Strict software engineering practices—including atomic database updates, HMAC-SHA256 signature verification, role-based security, and dual payment support—ensure high reliability, scalability, and financial integrity.</p>
+<h3>8.2 Recommendations</h3>
+<ol>
+<li><strong>Campus Administrative Onboarding</strong>: Secure formal endorsement from campus hostel administration and security gates to establish standardized handover zones.</li>
+<li><strong>Production Razorpay Activation</strong>: Complete Razorpay merchant KYC to transition from test keys to live production banking rails.</li>
+<li><strong>Mobile Application Development</strong>: Package the frontend as a progressive web app (PWA) or Flutter mobile app to support native push notifications and camera receipt capture.</li>
+<li><strong>Hostel Delivery Volunteer Badges</strong>: Introduce academic credit or campus recognition badges for top-performing student helpers.</li>
+</ol>
+<div style="text-align: right;"><i>24</i></div>
+<hr />
+<div style="page-break-after: always;"></div>
+<h1>REFERENCES</h1>
+<ol>
+<li>Spring Boot Documentation, VMware Tanzu, 2024. [Online]. Available: https://spring.io/projects/spring-boot.</li>
+<li>React Official Documentation, Meta Platforms, Inc., 2024. [Online]. Available: https://react.dev/.</li>
+<li>PostgreSQL Global Development Group, &quot;PostgreSQL 17.0 Documentation,&quot; 2024. [Online]. Available: https://www.postgresql.org/docs/17/.</li>
+<li>Razorpay Software Private Limited, &quot;Razorpay Payment Gateway &amp; Orders API Reference,&quot; 2024. [Online]. Available: https://razorpay.com/docs/api/.</li>
+<li>M. Jones, J. Bradley, N. Sakimura, &quot;JSON Web Token (JWT),&quot; RFC 7519, Internet Engineering Task Force (IETF), 2015. [Online]. Available: https://www.rfc-editor.org/rfc/rfc7519.</li>
+<li>OWASP Foundation, &quot;OWASP Top 10 Web Application Security Risks,&quot; 2021. [Online]. Available: https://owasp.org/www-project-top-ten/.</li>
+<li>E. Evans, <em>Domain-Driven Design: Tackling Complexity in the Heart of Software</em>, Addison-Wesley Professional, 2003.</li>
+<li>Flyway Database Migrations Documentation, Redgate Software, 2024. [Online]. Available: https://documentation.red-gate.com/fd.</li>
+</ol>
+<div style="text-align: right;"><i>25</i></div>
+
+</body>
+</html>

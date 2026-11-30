@@ -1,0 +1,76 @@
+version: "3.9"
+
+networks:
+  campuscarry-net:
+    driver: bridge
+
+volumes:
+  campuscarry-pgdata:
+    driver: local
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: campuscarry-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-campuscarry}
+      POSTGRES_USER: ${DB_USER:-campuscarry_app}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-campuscarry_dev_pw}
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - campuscarry-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-campuscarry_app} -d ${DB_NAME:-campuscarry}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - campuscarry-net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: campuscarry-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-docker}
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-campuscarry}
+      DB_USER: ${DB_USER:-campuscarry_app}
+      DB_PASSWORD: ${DB_PASSWORD:-campuscarry_dev_pw}
+      JWT_SECRET: ${JWT_SECRET:-change-me-to-a-long-random-base64-secret-in-prod-please-0123456789}
+      JWT_ACCESS_TTL_MINUTES: ${JWT_ACCESS_TTL_MINUTES:-30}
+      JWT_REFRESH_TTL_DAYS: ${JWT_REFRESH_TTL_DAYS:-14}
+      APP_CORS_ORIGINS: ${APP_CORS_ORIGINS:-http://localhost}
+      OTP_TTL_MINUTES: ${OTP_TTL_MINUTES:-10}
+      ESCROW_HOLD_DAYS: ${ESCROW_HOLD_DAYS:-7}
+      SEED_ENABLED: ${SEED_ENABLED:-true}
+      STORAGE_PUBLIC_BASE_URL: ${STORAGE_PUBLIC_BASE_URL:-http://localhost/api/v1/files}
+      SERVER_PORT: 8080
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+    networks:
+      - campuscarry-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api/v1}
+    container_name: campuscarry-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "${FRONTEND_PORT:-80}:80"
+    networks:
+      - campuscarry-net
