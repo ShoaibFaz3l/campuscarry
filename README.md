@@ -2,7 +2,7 @@
 
 > **B.Tech Project (Department of Information Technology)**  
 > **Institute:** Shri Guru Gobind Singhji Institute of Engineering and Technology (SGGSIE&T), Nanded  
-> **Student:** Shaikh Shoaib Fazal (`2024BIT510`)  
+> **Student:** Shaikh Mohammad Shoaib (`2024BIT510`)  
 > **Project Guide:** Prof. A. M. Fajge
 
 ---
@@ -11,7 +11,7 @@
 
 | Resource | Link |
 | :--- | :--- |
-| **Live Web Application (Frontend)** | [https://campuscarry-sggs.netlify.app](https://campuscarry-sggs.netlify.app) *(Backup: [symphonious-smakager-ea1a88.netlify.app](https://symphonious-smakager-ea1a88.netlify.app))* |
+| **Live Web Application (Frontend)** | [https://symphonious-smakager-ea1a88.netlify.app](https://symphonious-smakager-ea1a88.netlify.app) |
 | **Live Backend API** | [https://campuscarry-backend-rhe2.onrender.com/api/v1](https://campuscarry-backend-rhe2.onrender.com/api/v1) |
 | **API Docs (Swagger UI)** | [https://campuscarry-backend-rhe2.onrender.com/api/v1/docs/swagger-ui.html](https://campuscarry-backend-rhe2.onrender.com/api/v1/docs/swagger-ui.html) |
 | **Project Report (PDF)** | [CampusCarry_Project_Report.pdf](./CampusCarry_Project_Report.pdf) |
